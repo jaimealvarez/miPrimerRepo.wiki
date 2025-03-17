@@ -1,0 +1,3 @@
+# Documentación
+
+Aquí se encuentra la documentación del proyecto
